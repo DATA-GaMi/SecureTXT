@@ -13,7 +13,7 @@
 {
   "mcpServers": {
     "securetxt": {
-      "command": "E:\\.Net\\安全开发\\SecureTXT\\build\\dist\\Release\\SecureTxtMcpServer.exe",
+      "command": "SecureTxtMcpServer.exe",
       "args": [
         "--stdio"
       ]
@@ -27,7 +27,7 @@
 如果客户端走的是 HTTP / JSON 配置，也可以直接把服务端以 HTTP 模式启动：
 
 ```powershell
-E:\.Net\安全开发\SecureTXT\build\dist\Release\SecureTxtMcpServer.exe --http --host 127.0.0.1 --port 8765
+SecureTxtMcpServer.exe --http --host 127.0.0.1 --port 8765
 ```
 
 然后客户端可使用这种 JSON：
@@ -203,7 +203,7 @@ curl -X POST http://127.0.0.1:8765/mcp ^
 {
   "mcpServers": {
     "securetxt": {
-      "command": "E:\\.Net\\安全开发\\SecureTXT\\build\\dist\\Release\\SecureTxtMcpServer.exe",
+      "command": "SecureTxtMcpServer.exe",
       "args": [
         "--stdio"
       ],
@@ -234,7 +234,7 @@ curl -X POST http://127.0.0.1:8765/mcp ^
 {
   "mcpServers": {
     "securetxt": {
-      "command": "E:\\.Net\\安全开发\\SecureTXT\\build\\dist\\Release\\SecureTxtMcpServer.exe",
+      "command": "SecureTxtMcpServer.exe",
       "args": [
         "--stdio"
       ],
@@ -274,7 +274,7 @@ Cherry Studio 当前公开文档重点展示的是界面里手动填写：
 {
   "name": "securetxt",
   "type": "STDIO",
-  "command": "E:\\.Net\\安全开发\\SecureTXT\\build\\dist\\Release\\SecureTxtMcpServer.exe",
+  "command": "SecureTxtMcpServer.exe",
   "args": [
     "--stdio"
   ]
@@ -384,11 +384,11 @@ Cherry Studio 当前公开文档重点展示的是界面里手动填写：
 {
   "mcpServers": {
     "securetxt": {
-      "command": "E:\\.Net\\安全开发\\SecureTXT\\build\\dist\\Release\\SecureTxtMcpServer.exe",
+      "command": "SecureTxtMcpServer.exe",
       "args": [
         "--stdio"
       ],
-      "cwd": "E:\\.Net\\安全开发\\SecureTXT\\build\\dist\\Release"
+      "cwd": "E:\\"
     }
   }
 }
