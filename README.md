@@ -82,7 +82,7 @@ cmake --build build --config Release
 {
   "mcpServers": {
     "securetxt": {
-      "command": "E:\\.Net\\安全开发\\SecureTXT\\build\\dist\\Release\\SecureTxtMcpServer.exe",
+      "command": "SecureTxtMcpServer.exe",
       "args": [
         "--stdio"
       ]
