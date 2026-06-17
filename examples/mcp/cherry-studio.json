@@ -1,0 +1,8 @@
+{
+  "name": "securetxt",
+  "type": "STDIO",
+  "command": "E:\\.Net\\安全开发\\SecureTXT\\build\\dist\\Release\\SecureTxtMcpServer.exe",
+  "args": [
+    "--stdio"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 5,
+  "method": "tools/call",
+  "params": {
+    "name": "securetxt_replace",
+    "arguments": {
+      "filePath": "E:\\Docs\\note.detxt",
+      "find": "old",
+      "replacement": "new",
+      "writeBack": true
+    }
+  }
+}

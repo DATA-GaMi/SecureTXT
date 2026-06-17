@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "securetxt": {
+      "command": "E:\\.Net\\安全开发\\SecureTXT\\build\\dist\\Release\\SecureTxtMcpServer.exe",
+      "args": [
+        "--stdio"
+      ],
+      "env": {},
+      "disabled": false
+    }
+  }
+}
